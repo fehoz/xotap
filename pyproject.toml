@@ -1,0 +1,4 @@
+[project]
+name = "xotap"
+version = "0.1.0"
+description = "xotap: compact git utility for trailer parse (python)"
